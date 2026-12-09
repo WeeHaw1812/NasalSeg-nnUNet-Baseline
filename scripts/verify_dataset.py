@@ -1,6 +1,7 @@
 """Independently verify EXP00 against the original NasalSeg ZIP."""
 
 import argparse
+import os
 import csv
 import hashlib
 import json
@@ -30,7 +31,10 @@ def main():
     parser.add_argument(
         "--raw-dir",
         type=Path,
-        default=PROJECT_ROOT / "nnUNet_raw"
+        default=Path(
+            os.environ.get("nnUNet_raw")
+            or PROJECT_ROOT / "nnUNet_raw"
+        )
     )
 
     args = parser.parse_args()

@@ -136,7 +136,7 @@ verify_configuration
 
 echo "=== RAW DATASET VERIFICATION ==="
 
-python scripts/verify_dataset.py
+python scripts/verify_dataset.py --raw-dir "$nnUNet_raw"
 
 cmp \
     "$PROJECT_ROOT/reports/EXP00/dataset_sha256_manifest.csv" \

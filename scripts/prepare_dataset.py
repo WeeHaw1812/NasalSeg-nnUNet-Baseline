@@ -5,6 +5,7 @@ No manual geometry, voxel or label modifications.
 """
 
 import argparse
+import os
 import hashlib
 import json
 import shutil
@@ -62,7 +63,10 @@ def main():
     parser.add_argument(
         "--raw-dir",
         type=Path,
-        default=PROJECT_ROOT / "nnUNet_raw"
+        default=Path(
+            os.environ.get("nnUNet_raw")
+            or PROJECT_ROOT / "nnUNet_raw"
+        )
     )
 
     args = parser.parse_args()
