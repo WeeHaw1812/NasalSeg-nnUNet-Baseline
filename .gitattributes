@@ -11,3 +11,18 @@
 
 # Preserve original whitespace in generated system snapshot
 /environment/EXP00/system-info.txt -whitespace
+
+# Preserve exact bytes of EXP00 configuration snapshots
+/experiments/EXP00/dataset.json -text
+/experiments/EXP00/dataset_fingerprint.json -text
+/experiments/EXP00/nnUNetPlans.json -text
+/experiments/EXP00/splits_final.json -text
+/experiments/EXP00/dataset_sha256_manifest.csv -text
+/experiments/EXP00/preprocessed_sha256.txt -text
+/experiments/EXP00/SHA256SUMS -text
+
+# Allow original CRLF endings in the frozen CSV manifest
+/experiments/EXP00/dataset_sha256_manifest.csv whitespace=cr-at-eol
+
+# Allow original CRLF endings in the frozen CSV manifest
+/experiments/EXP00/dataset_sha256_manifest.csv whitespace=cr-at-eol

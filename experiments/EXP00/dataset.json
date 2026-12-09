@@ -1,0 +1,15 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "maxillary_sinus_right": 1,
+        "maxillary_sinus_left": 2,
+        "nasal_cavity_right": 3,
+        "nasal_cavity_left": 4,
+        "nasal_pharynx": 5
+    },
+    "numTraining": 130,
+    "file_ending": ".nrrd"
+}
