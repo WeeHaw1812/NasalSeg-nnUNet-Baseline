@@ -1,0 +1,2 @@
+# Dataset download dependency for EXP00
+gdown==6.5.2
