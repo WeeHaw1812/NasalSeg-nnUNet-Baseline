@@ -1,0 +1,11 @@
+Repository commit: 4a74240e3ceba5b505396c38907df0ffd6646994
+GitHub commit: 4a74240e3ceba5b505396c38907df0ffd6646994
+nnU-Net source tree: a5d96e3cf4d01ff89acd0e2fc2834c0b731ee784
+nnU-Net version: 2.8.1
+Source: /workspace/NasalSeg-nnUNet-Baseline/nnUNet/nnunetv2/__init__.py
+=== EDITABLE PACKAGES ===
+Package  Version Editable project location
+-------- ------- ------------------------------------------
+nnunetv2 2.8.1   /workspace/NasalSeg-nnUNet-Baseline/nnUNet
+=== DEPENDENCY CHECK ===
+No broken requirements found.

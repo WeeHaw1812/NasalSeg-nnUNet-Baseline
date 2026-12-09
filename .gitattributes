@@ -1,0 +1,13 @@
+# Shell scripts must use Linux line endings
+*.sh text eol=lf
+
+# Preserve exact bytes of frozen environment snapshots
+/environment/EXP00/pip-freeze.txt -text
+/environment/EXP00/requirements.txt -text
+/environment/EXP00/packages.json -text
+/environment/EXP00/system-info.txt -text
+/environment/EXP00/source-info.txt -text
+/environment/EXP00/SHA256SUMS -text
+
+# Preserve original whitespace in generated system snapshot
+/environment/EXP00/system-info.txt -whitespace
